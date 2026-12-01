@@ -1,0 +1,7 @@
+# Phase 4/5: neural-network training and experiments
+numpy
+pandas
+matplotlib
+tqdm
+ipykernel
+torch

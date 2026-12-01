@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Secrets
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Trained models (large)
+*.pt
+*.pth
+backend/models/
+
+# OS
+.DS_Store
+Thumbs.db

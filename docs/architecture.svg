@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="system-ui, sans-serif" font-size="14">
+  <style>
+    .box { fill: #1e232b; stroke: #4f8cff; stroke-width: 1.5; rx: 10; }
+    .ml  { stroke: #3cc878; }
+    .t   { fill: #e8ebf0; text-anchor: middle; }
+    .s   { fill: #98a2b3; text-anchor: middle; font-size: 12px; }
+    .arr { stroke: #98a2b3; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#98a2b3"/></marker></defs>
+  <rect width="760" height="360" fill="#14171c"/>
+  <rect class="box" x="30" y="30" width="200" height="70"/><text class="t" x="130" y="62">React frontend</text><text class="s" x="130" y="82">Board, hooks, replays</text>
+  <rect class="box" x="280" y="30" width="200" height="70"/><text class="t" x="380" y="62">FastAPI server</text><text class="s" x="380" y="82">REST + WebSocket rooms</text>
+  <rect class="box" x="530" y="30" width="200" height="70"/><text class="t" x="630" y="62">PostgreSQL / SQLite</text><text class="s" x="630" y="82">games, moves, Elo</text>
+  <rect class="box" x="280" y="150" width="200" height="70"/><text class="t" x="380" y="182">Game service</text><text class="s" x="380" y="202">sessions, undo, replay</text>
+  <rect class="box" x="280" y="270" width="200" height="70"/><text class="t" x="380" y="302">Rules engine</text><text class="s" x="380" y="322">moves, captures, status</text>
+  <rect class="box ml" x="30" y="150" width="200" height="70"/><text class="t" x="130" y="182">Minimax AI</text><text class="s" x="130" y="202">alpha-beta, TT, deepening</text>
+  <rect class="box ml" x="30" y="270" width="200" height="70"/><text class="t" x="130" y="302">MCTS + PyTorch net</text><text class="s" x="130" y="322">self-play training</text>
+  <rect class="box ml" x="530" y="270" width="200" height="70"/><text class="t" x="630" y="302">Arena + Elo</text><text class="s" x="630" y="322">benchmarks, ratings</text>
+  <path class="arr" d="M230,65 L280,65"/><path class="arr" d="M480,65 L530,65"/>
+  <path class="arr" d="M380,100 L380,150"/><path class="arr" d="M380,220 L380,270"/>
+  <path class="arr" d="M280,185 L230,185"/><path class="arr" d="M230,305 L280,305"/>
+  <path class="arr" d="M480,305 L530,305"/>
+</svg>

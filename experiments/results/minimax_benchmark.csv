@@ -1,0 +1,9 @@
+depth,transposition_table,avg_nodes,avg_seconds
+2,False,20,0.004
+2,True,19,0.003
+4,False,332,0.049
+4,True,199,0.029
+6,False,4336,0.419
+6,True,1307,0.121
+8,False,49800,4.745
+8,True,8355,0.846
